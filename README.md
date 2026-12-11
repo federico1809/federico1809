@@ -5,14 +5,12 @@ Python · SQL · AWS · DevOps · LLMs
 
 I build end-to-end data and machine learning solutions with a focus on validation, reproducibility, and production readiness. My background combines 5+ years in QA Engineering and Scrum Master roles — including a Scrum Master certification — which shaped a systems mindset and structured approach to both engineering and team facilitation, with a Political Science degree that strengthened my research and quantitative reasoning.
 
-Currently **Tech Lead & Machine Learning Engineer at PhysaFlow**, a climate-tech AI startup optimizing data centers in real time using biomimicry and edge-native AI. PhysaFlow is part of the Harvard Alumni Entrepreneurs Accelerator (2026 cohort) and is benchmarking against NERSC telemetry at Lawrence Berkeley National Lab.
+Currently **Data Engineer & AI/LLM Engineer at PhysaFlow**, a climate-tech AI startup optimizing data centers in real time using biomimicry and edge-native AI. PhysaFlow is part of the Harvard Alumni Entrepreneurs Accelerator (2026 cohort) and is benchmarking against NERSC telemetry at Lawrence Berkeley National Lab.
 
-- **As Scrum Master** (official role): sprint planning and facilitation, ceremony ownership, and onboarding of new team members.
-- **As Tech Lead**: technical escalation point for the engineering team, architecture and delivery decisions across the RAG and infrastructure stack.
-- **As Data Engineer**: built and operate the production RAG pipeline — semantic chunking, SBERT embeddings, vector database integration, MMR-based retrieval, and automated evaluation pipelines.
-- **As DevOps**: sole owner of the AWS environment, scaled from 20 to 29 production tenants — EC2 fleet, Docker deploy pipelines, CI/CD with self-hosted runners, AWS Bedrock, and observability as code.
+- **As Data Engineer**: built and operate the production RAG pipeline — document extraction, semantic chunking, SBERT embeddings, pgvector integration, MMR-based retrieval, and automated evaluation with RAGAS.
+- **As DevOps**: sole owner of the AWS environment, scaled from 20 to 30 production tenants — EC2 fleet across us-east-1/us-east-2, Docker deploy pipelines, CI/CD with GitHub Actions self-hosted runners, AWS Bedrock (Llama 3.1 8B), Airflow, and Prometheus/Grafana observability as code. Diagnosed and resolved critical production incidents, including a compromised AWS credential rotated across 6 services in 2 regions and a full GitHub org migration re-registering 3 CI/CD runners.
 
-Concurrently working as Data Analyst at Bethel Legal Solutions, and as a Teaching Assistant for an 8-month Data Science bootcamp at Henry, supporting students through SQL, databases, and EDA modules.
+Also working as a Teaching Assistant for an 8-month Data Science bootcamp at Henry, supporting students through SQL, databases, and EDA modules.
 
 ### Featured Projects
 
@@ -51,7 +49,7 @@ Production-grade recommendation system built on the Instacart dataset (~2M trans
 
 **AI & LLMs:** LangChain · ChromaDB · pgvector · SBERT · RAGAS · AWS Bedrock (Llama 3.1 8B) · OpenAI API
 
-**MLOps & Deployment:** Docker · GitHub Actions (CI/CD) · FastAPI · Streamlit · MLflow · AWS ECS Fargate · AWS S3 · AWS RDS · AWS EC2
+**MLOps & Deployment:** Docker · GitHub Actions (CI/CD) · Airflow · FastAPI · Streamlit · MLflow · AWS ECS Fargate · AWS S3 · AWS RDS · AWS EC2
 
 **Data Analysis & BI:** EDA · Statistical Analysis · Power BI · Tableau · Excel
 
